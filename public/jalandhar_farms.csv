@@ -1,0 +1,11 @@
+Farm_ID,Latitude,Longitude,Date,Soil_Moisture (%),Soil_Temperature (°C),Soil_Type,NDVI,Rainfall_mm,Crop_Recommended,Suitability,Comments
+JLD-1,31.301388223602263,75.52932893544455,2025-11-14,25.1,29.6,Loam,0.56,10.1,Maize,Fit,
+JLD-2,31.37293097952877,75.62493547942017,2025-11-14,27.7,25.7,Silty,0.53,3.2,Maize,Fit,
+JLD-3,31.345055076878364,75.53063492199233,2025-11-14,12.0,33.1,Sandy,0.7,5.1,Wheat,Not Fit,Check moisture, temp, and soil type!
+JLD-4,31.303191743014022,75.55678713769115,2025-11-14,26.0,20.9,Clay,0.61,4.7,Rice,Fit,
+JLD-5,31.31433003788686,75.59110427905401,2025-11-14,32.0,22.7,Clay,0.73,9.3,Sugarcane,Fit,
+JLD-6,31.362105538240456,75.55216493868946,2025-11-14,27.9,31.8,Sandy,0.77,2.9,Wheat,Not Fit,Check moisture, temp, and soil type!
+JLD-7,31.349373796962066,75.61633702813603,2025-11-14,28.5,29.0,Loam,0.54,2.9,Wheat,Not Fit,Check moisture, temp, and soil type!
+JLD-8,31.364231276393703,75.5644128586416,2025-11-14,23.3,31.0,Loam,0.6,7.1,Rice,Fit,
+JLD-9,31.31083925428059,75.62527620852786,2025-11-14,28.1,27.8,Silty,0.57,2.5,Maize,Not Fit,Check moisture, temp, and soil type!
+JLD-10,31.3438289958013,75.60321247224803,2025-11-14,33.8,22.7,Sandy,0.7,10.4,Rice,Not Fit,Check moisture, temp, and soil type!

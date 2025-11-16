@@ -1,0 +1,4 @@
+- [x] Add MapComponent as absolute background for the entire page below header
+- [x] Ensure map uses mapLocation prop for location-based display
+- [x] Overlay Cards with z-10 and semi-transparent backgrounds
+- [x] Test rendering and adjust if needed
